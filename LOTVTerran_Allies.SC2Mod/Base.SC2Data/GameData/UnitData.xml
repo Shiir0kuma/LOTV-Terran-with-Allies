@@ -203,4 +203,8 @@
             <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
         </CardLayouts>
     </CUnit>
+    <!-- Adding multi setup back to void campaign overlords. -->
+    <CUnit id="Overlord">
+        <BehaviorArray Link="Detector8"/>
+    </CUnit>
 </Catalog>

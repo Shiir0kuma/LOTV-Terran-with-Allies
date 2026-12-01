@@ -54,14 +54,18 @@ The Growing Shadow :
 
 Spear of Adun :
 
-- Allies : Kuro's Forces, Zeratul Warband
+- Allies : Kuro's Forces, Daelaam Survivor
 
-- an outpost of corrupted daelaam protoss are present close to player starting base
-destroy all photon cannon and zeratul warband will send DT to cut their nervs cords making them ally
-- Zerg base move to the last power cell (middle one)
-- previous zerg base is replace with a protoss base
-- After clearing the power cells, a 5 - 10 minutes timer start defend your main base and help your allies much as possible
-- Clearing the zerg base on the last power cell will make the last section easier
+- Objectif bonus donne acces à plus de tech pour Kuro
+- Les alliés deviennent plus puissant avec plus d'outpost
+- Derriere la derniere cellule (celle au centre) une base zerg est présente la détruire est un objectif bonus qui rendra la 2eme phase plus simple
+- L'ancienne base zerg est remplacée par une autre base protoss
+- Les protoss d'amon utilisent les variantes aiur
+- Périodiquement des vagues aeriennes attaque le flanc de kuro (vulnérable sauf si outpost au milieu est pris)
+- Quand toutes les cellules sont detruite une autre phase commence, il faut defendre kuro pendant 15 minutes 10 minutes ?? a définir
+- 2 choix possible : Attaque et défense
+Defense : kuro va renforcer le flanc de l'allié daelaam pour contenir les attaques les vagues seront plus grosses en contre partis
+Attaque : Kuro enverra des unités affronter les vagues ennemis mais ne renforcera pas les daelaam au risque qu'ils se fassent submergé
 
 
 Sky Shield :

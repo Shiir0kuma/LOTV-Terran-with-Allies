@@ -23,8 +23,8 @@ bool lib422022CB_gt_PassiveIncome_Func (bool testConds, bool runActions) {
         return true;
     }
 
-    PlayerModifyPropertyInt(1, c_playerPropMinerals, c_playerPropOperAdd, 500);
-    PlayerModifyPropertyInt(1, c_playerPropVespene, c_playerPropOperSetTo, 500);
+    PlayerModifyPropertyInt(1, c_playerPropMinerals, c_playerPropOperAdd, 350);
+    PlayerModifyPropertyInt(1, c_playerPropVespene, c_playerPropOperAdd, 125);
     return true;
 }
 
@@ -166,6 +166,7 @@ bool lib422022CB_gt_InitPlayer_Func (bool testConds, bool runActions) {
         PlayerModifyPropertyInt(lv_player, c_playerPropSuppliesLimit, c_playerPropOperSetTo, 5000);
         PlayerModifyPropertyInt(lv_player, c_playerPropMinerals, c_playerPropOperSetTo, 5000);
         PlayerModifyPropertyInt(lv_player, c_playerPropVespene, c_playerPropOperSetTo, 5000);
+        AISetAPM(lv_player, 5000);
         lv_player = (lv_player+1);
     }
     return true;
