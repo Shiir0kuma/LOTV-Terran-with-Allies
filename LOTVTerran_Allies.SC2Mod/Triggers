@@ -1247,6 +1247,8 @@
             <Variable Type="Variable" Library="422022CB" Id="0D0B4978"/>
             <Event Type="FunctionCall" Library="422022CB" Id="4BC6206D"/>
             <Action Type="FunctionCall" Library="422022CB" Id="0654EE5A"/>
+            <Action Type="FunctionCall" Library="422022CB" Id="E7DF5919"/>
+            <Action Type="FunctionCall" Library="422022CB" Id="86021D86"/>
         </Element>
         <Element Type="Variable" Id="0D0B4978">
             <VariableType>
@@ -1410,6 +1412,56 @@
         <Element Type="Param" Id="4A5B420F">
             <Variable Type="Variable" Library="422022CB" Id="0D0B4978"/>
             <ExpressionCode Value="A"/>
+        </Element>
+        <Element Type="FunctionCall" Id="E7DF5919">
+            <FunctionDef Type="FunctionDef" Library="Ntve" Id="943DF2F7"/>
+            <Parameter Type="Param" Library="422022CB" Id="715FDE8B"/>
+            <Parameter Type="Param" Library="422022CB" Id="4772EF4E"/>
+            <Parameter Type="Param" Library="422022CB" Id="5FACFFC9"/>
+            <Parameter Type="Param" Library="422022CB" Id="C1E3A90C"/>
+        </Element>
+        <Element Type="Param" Id="715FDE8B">
+            <ParameterDef Type="ParamDef" Library="Ntve" Id="75FC31CB"/>
+            <Value>1</Value>
+            <ValueType Type="int"/>
+        </Element>
+        <Element Type="Param" Id="4772EF4E">
+            <ParameterDef Type="ParamDef" Library="Ntve" Id="4AA9487D"/>
+            <Preset Type="PresetValue" Library="Ntve" Id="1EF3C4D1"/>
+        </Element>
+        <Element Type="Param" Id="5FACFFC9">
+            <ParameterDef Type="ParamDef" Library="Ntve" Id="C93A9DCB"/>
+            <Preset Type="PresetValue" Library="Ntve" Id="D6715A64"/>
+        </Element>
+        <Element Type="Param" Id="C1E3A90C">
+            <ParameterDef Type="ParamDef" Library="Ntve" Id="EEF303AC"/>
+            <Value>60</Value>
+            <ValueType Type="int"/>
+        </Element>
+        <Element Type="FunctionCall" Id="86021D86">
+            <FunctionDef Type="FunctionDef" Library="Ntve" Id="943DF2F7"/>
+            <Parameter Type="Param" Library="422022CB" Id="19D5A55B"/>
+            <Parameter Type="Param" Library="422022CB" Id="D8AF20B4"/>
+            <Parameter Type="Param" Library="422022CB" Id="AAA1C1E4"/>
+            <Parameter Type="Param" Library="422022CB" Id="7EF9E2B6"/>
+        </Element>
+        <Element Type="Param" Id="19D5A55B">
+            <ParameterDef Type="ParamDef" Library="Ntve" Id="75FC31CB"/>
+            <Value>1</Value>
+            <ValueType Type="int"/>
+        </Element>
+        <Element Type="Param" Id="D8AF20B4">
+            <ParameterDef Type="ParamDef" Library="Ntve" Id="4AA9487D"/>
+            <Preset Type="PresetValue" Library="Ntve" Id="74DE5DFF"/>
+        </Element>
+        <Element Type="Param" Id="AAA1C1E4">
+            <ParameterDef Type="ParamDef" Library="Ntve" Id="C93A9DCB"/>
+            <Preset Type="PresetValue" Library="Ntve" Id="D6715A64"/>
+        </Element>
+        <Element Type="Param" Id="7EF9E2B6">
+            <ParameterDef Type="ParamDef" Library="Ntve" Id="EEF303AC"/>
+            <Value>60</Value>
+            <ValueType Type="int"/>
         </Element>
     </Library>
 </TriggerData>

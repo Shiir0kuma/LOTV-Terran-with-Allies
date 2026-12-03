@@ -107,6 +107,18 @@
         <Food value="0"/>
     </CUnit>
     <CUnit id="HerculesLander">
+        <!-- Same life, shields and regeneration as the Hercules unit (Food kept: the lander provides supply). -->
+        <LifeStart value="1000"/>
+        <LifeMax value="1000"/>
+        <LifeArmor value="5"/>
+        <LifeRegenDelay value="15"/>
+        <LifeRegenRate value="2"/>
+        <ShieldsStart value="500"/>
+        <ShieldsMax value="500"/>
+        <ShieldArmor value="1"/>
+        <ShieldRegenDelay value="5"/>
+        <ShieldRegenRate value="5"/>
+        <ShieldArmorLevel value="1"/>
         <AbilArray Link="TrainHercules"/>
         <AbilArray Link="HerculesResearch"/>
         <AbilArray Link="Rally"/>
@@ -137,7 +149,8 @@
                 <Row value="0"/>
                 <Column value="2"/>
             </LayoutButtons>
-            <LayoutButtons Face="Rally" Type="AbilCmd" AbilCmd="Rally,255" Row="2" Column="4"/>
+            <LayoutButtons Face="Rally" Type="AbilCmd" AbilCmd="Rally,255" Row="1" Column="4"/>
+            <LayoutButtons Face="Cancel" Type="AbilCmd" AbilCmd="que8,CancelLast" Row="2" Column="4"/>
             <LayoutButtons>
                 <Face value="EngineeringBay"/>
                 <Type value="Submenu"/>
@@ -203,8 +216,24 @@
             <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
         </CardLayouts>
     </CUnit>
+    <CUnit id="HerculesLanderFlying">
+        <!-- Same life, shields and regeneration as the Hercules unit (Food kept). -->
+        <LifeStart value="1000"/>
+        <LifeMax value="1000"/>
+        <LifeArmor value="5"/>
+        <LifeRegenDelay value="15"/>
+        <LifeRegenRate value="2"/>
+        <ShieldsStart value="500"/>
+        <ShieldsMax value="500"/>
+        <ShieldArmor value="1"/>
+        <ShieldRegenDelay value="5"/>
+        <ShieldRegenRate value="5"/>
+        <ShieldArmorLevel value="1"/>
+    </CUnit>
     <!-- Adding multi setup back to void campaign overlords. -->
     <CUnit id="Overlord">
         <BehaviorArray Link="Detector8"/>
+        <Speed value="1.875"/>
+        <Acceleration value="2.125"/>
     </CUnit>
 </Catalog>

@@ -169,6 +169,8 @@ bool lib422022CB_gt_InitPlayer_Func (bool testConds, bool runActions) {
         AISetAPM(lv_player, 5000);
         lv_player = (lv_player+1);
     }
+    PlayerModifyPropertyInt(1, c_playerPropSuppliesMade, c_playerPropOperSetTo, 60);
+    PlayerModifyPropertyInt(1, c_playerPropSuppliesLimit, c_playerPropOperSetTo, 60);
     return true;
 }
 
